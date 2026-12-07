@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "922162884951",
+    "project_id": "phishguarddd",
+    "storage_bucket": "phishguarddd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:922162884951:android:527034a64f9ae7fc808e12",
+        "android_client_info": {
+          "package_name": "com.phishguard.phishguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBkFGT_oSufBRwb3iM6yTLHR1QKHK2Gjrc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
