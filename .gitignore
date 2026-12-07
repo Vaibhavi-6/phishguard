@@ -7,3 +7,4 @@
 "app/*.log" 
 "backend/**/__pycache__/" 
 "backend/**/*.pyc" 
+"backend/firebase-service-account.json" 
